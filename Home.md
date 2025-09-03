@@ -2,7 +2,7 @@
 
 **Module 1: Counting Methods**
 * Combinatorics; the Multiplication Principle
-* > fdfd
+* * did
 * Sets; the Addition Principle
 * Functions
 * Probability 
